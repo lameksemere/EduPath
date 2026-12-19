@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact EduPath</title>
+  <meta name="description" content="Contact EduPath to report a broken link, suggest a scholarship, or ask for help.">
+  <meta name="theme-color" content="#0B2545">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact">
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="app-header"></div>
+  <main id="main">
+    <section class="page-head"><div class="wrap"><h1>Contact us</h1><p>Report a broken link, suggest a scholarship, or ask for help.</p></div></section>
+    <section class="section">
+      <div class="wrap split">
+        <div class="card">
+          <form id="cform" novalidate>
+            <div class="row">
+              <div class="field"><label for="cName">Your name</label><input id="cName" type="text" autocomplete="name" required><div class="err" id="eName"></div></div>
+              <div class="field"><label for="cEmail">Email or phone (optional)</label><input id="cEmail" type="text" autocomplete="email"><div class="hint">So we can reply to you.</div></div>
+            </div>
+            <div class="field"><label for="cTopic">What is this about?</label>
+              <select id="cTopic"><option>Question</option><option>Broken or wrong link</option><option>Suggest a scholarship</option><option>Wrong date or detail</option><option>Something else</option></select></div>
+            <div class="field"><label for="cMsg">Message</label><textarea id="cMsg" required></textarea><div class="err" id="eMsg"></div></div>
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <p class="small muted" style="margin:.8rem 0 0">This demo stores your message on this device for the site administrator. For urgent help, speak to your head teacher or call the provider.</p>
+          </form>
+          <div id="sent" hidden><div class="notice notice-ok"><strong>Thank you.</strong> Your message has been saved.</div><button class="btn btn-ghost" type="button" id="again">Send another</button></div>
+        </div>
+        <aside class="stack">
+          <div class="card"><h3>Reach us</h3><ul class="list-clean" id="reach"></ul></div>
+          <div class="card"><h3>Before you write</h3><p class="small" style="margin:0">Check the <a href="guidance.html#safety">safety tips</a> and the <a href="about.html">questions on the About page</a>. EduPath cannot approve or process applications – only the provider can.</p></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <div id="app-footer"></div>
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

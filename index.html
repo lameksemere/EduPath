@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EduPath – Find scholarships, get guidance, build your future</title>
+  <meta name="description" content="EduPath helps learners in Majengo, Mombasa and across Kenya find scholarships and bursaries, check eligibility, apply with confidence and learn for free.">
+  <meta name="theme-color" content="#0B2545">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="app-header"></div>
+  <noscript><div class="wrap"><p class="notice notice-warn">EduPath needs JavaScript to show scholarships. Please turn it on in your browser.</p></div></noscript>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-in">
+        <div>
+          <span class="eyebrow" style="color:var(--gold)">For learners in Majengo and across Kenya</span>
+          <h1>Find scholarships. Get guidance. <em>Build your future.</em></h1>
+          <p class="lead">Funding and free learning support for learners – in one clear place. Search real opportunities, check if you qualify, and apply on the official site.</p>
+          <form class="hero-search" id="heroSearch" role="search" action="scholarships.html">
+            <label class="sr" for="heroQ">Search scholarships</label>
+            <input id="heroQ" name="q" type="search" placeholder="e.g. Elimu, bursary, university" autocomplete="off">
+            <button class="btn btn-gold" type="submit">Search</button>
+          </form>
+          <div class="hero-cta">
+            <a class="btn btn-ghost" href="scholarships.html">Explore scholarships</a>
+            <a class="btn btn-ghost" href="#how">How it works</a>
+          </div>
+          <div class="hero-facts" id="heroFacts"></div>
+        </div>
+        <svg class="hero-art" viewBox="0 0 440 360" role="img" aria-label="A path climbing from the coast towards a rising sun and a graduation cap">
+          <circle cx="330" cy="120" r="78" fill="#E9A23B" opacity=".18"/>
+          <circle cx="330" cy="120" r="52" fill="#E9A23B" opacity=".9"/>
+          <g stroke="#E9A23B" stroke-width="4" stroke-linecap="round" opacity=".75">
+            <path d="M330 30v-14M330 224v14M240 120h-14M434 120h-14M266 56l-10-10M394 56l10-10"/>
+          </g>
+          <path d="M0 300c70-40 120-10 190-40s110-70 250-60v160H0Z" fill="#0d4a5c"/>
+          <path d="M0 330c80-30 150 0 230-30s140-40 210-20v80H0Z" fill="#0a3a4b"/>
+          <path d="M30 340c70-50 150-10 190-60s40-80 120-100" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-dasharray="2 20" opacity=".9"/>
+          <g transform="translate(272 62)">
+            <path d="M58 6 4 33l54 27 54-27L58 6Z" fill="#fff"/>
+            <path d="M24 46v22c0 8 15 16 34 16s34-8 34-16V46L58 62 24 46Z" fill="#CFE3EC"/>
+            <path d="M108 33v32" stroke="#E9A23B" stroke-width="5" stroke-linecap="round"/><circle cx="108" cy="70" r="6" fill="#E9A23B"/>
+          </g>
+        </svg>
+      </div>
+      <svg class="hero-wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30c240 40 480 40 720 10s480-30 720 5v15H0Z" fill="#F6F3EC"/></svg>
+    </section>
+
+    <section class="section" id="how">
+      <div class="wrap">
+        <div class="section-head center"><span class="eyebrow">Four simple steps</span><h2>A simple path to your opportunity</h2><p>Search, check, apply, grow – the same four steps every time, so you always know what to do next.</p></div>
+        <div class="grid g4 path">
+          <div class="step"><div class="num">1</div><h3>Search</h3><p>Find scholarships that match your level, subject and need.</p></div>
+          <div class="step"><div class="num">2</div><h3>Check</h3><p>Review eligibility so you only apply where you qualify.</p></div>
+          <div class="step"><div class="num">3</div><h3>Apply</h3><p>Follow step-by-step guidance and apply on the official site.</p></div>
+          <div class="step"><div class="num">4</div><h3>Grow</h3><p>Use free learning resources while you wait and after.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <div class="section-head"><h2>Explore opportunities by category</h2><p>Start with what you need most today.</p></div>
+        <div class="grid g4 cats" id="cats"></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <div style="display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap;margin-bottom:1.2rem">
+          <div class="section-head" style="margin:0"><h2>Featured scholarships</h2><p style="margin:0">Real programmes with official links. Open one to see eligibility and documents.</p></div>
+          <a class="btn btn-ghost btn-sm" href="scholarships.html">View all →</a>
+        </div>
+        <div class="grid g3" id="featured"></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="wrap split">
+        <div>
+          <h2>Upcoming deadlines</h2>
+          <p class="muted">Soonest first. Tap one to see the details and set a reminder.</p>
+          <div id="deadlines"></div>
+        </div>
+        <aside class="card sticky" id="homeAside"></aside>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <div class="card" style="background:var(--navy);color:#fff;border:0">
+          <div class="grid g2" style="align-items:center">
+            <div><h2 style="color:#fff;margin-bottom:.3em">Stay safe from fake scholarships</h2>
+              <p style="color:#cfe0f1;margin:0">Genuine scholarships never ask you to pay to apply. Always use the official button on EduPath and check the web address.</p></div>
+            <div style="text-align:right"><a class="btn btn-gold" href="guidance.html#safety">Read the safety tips</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="app-footer"></div>
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/scholarship-card.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

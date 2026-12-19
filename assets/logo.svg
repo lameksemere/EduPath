@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" role="img" aria-label="EduPath">
+  <g transform="translate(4 4) scale(.96)">
+    <rect width="48" height="48" rx="12" fill="#0B2545"/>
+    <path d="M24 9 8.5 17 24 25l15.5-8L24 9Z" fill="#fff"/>
+    <path d="M15 21v6.5c0 2.2 4 4.5 9 4.5s9-2.3 9-4.5V21l-9 4.6L15 21Z" fill="#CFE3EC"/>
+    <path d="M39.5 17v9" stroke="#E9A23B" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="39.5" cy="28.5" r="2.2" fill="#E9A23B"/>
+    <path d="M7 41c6-6 10 1 16-3s9-7 18-3" stroke="#2BB3A3" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  </g>
+  <text x="62" y="35" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#0B2545" letter-spacing="-.5">Edu<tspan fill="#0F766E">Path</tspan></text>
+  <text x="63" y="49" font-family="Arial, sans-serif" font-size="8.5" fill="#56637A" letter-spacing=".6">SCHOLARSHIPS &amp; LEARNING HUB</text>
+</svg>

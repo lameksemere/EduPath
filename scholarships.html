@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scholarships – search, filter and compare funding | EduPath</title>
+  <meta name="description" content="Search scholarships, bursaries and funding for secondary school, TVET, university and postgraduate study. Filter by country, level, subject and funding type.">
+  <meta name="theme-color" content="#0B2545">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="scholarships">
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="app-header"></div>
+  <main id="main">
+    <section class="page-head">
+      <div class="wrap">
+        <h1>Scholarship opportunities</h1>
+        <p>Search, filter and compare funding. Every listing links to the provider's official site.</p>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="wrap">
+        <div id="notice"></div>
+        <form class="searchbar" id="searchForm" role="search" onsubmit="return false">
+          <div class="input-ico">
+            <span class="ico-wrap"></span>
+            <label class="sr" for="q">Search scholarships</label>
+            <input id="q" type="search" placeholder="Search scholarships by name, provider or keyword" autocomplete="off">
+          </div>
+          <button class="btn btn-primary" type="submit" id="searchBtn">Search</button>
+        </form>
+        <div style="display:flex;gap:.6rem;align-items:center;margin-top:.7rem;flex-wrap:wrap">
+          <button class="btn btn-ghost btn-sm filter-toggle" type="button" id="filterToggle" aria-expanded="false">Filters</button>
+          <span class="muted small" id="profileHint"></span>
+        </div>
+        <div class="filters" id="filters">
+          <div><label class="sr" for="fCountry">Country</label><select id="fCountry"></select></div>
+          <div><label class="sr" for="fLevel">Education level</label><select id="fLevel"></select></div>
+          <div><label class="sr" for="fSubject">Subject area</label><select id="fSubject"></select></div>
+          <div><label class="sr" for="fType">Funding type</label><select id="fType"></select></div>
+          <div><label class="sr" for="fStatus">Status</label><select id="fStatus"></select></div>
+        </div>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin:1.1rem 0 .8rem">
+          <p class="muted" id="count" aria-live="polite" style="margin:0"></p>
+          <div style="display:flex;gap:.6rem;align-items:center;flex-wrap:wrap">
+            <button class="btn btn-ghost btn-sm" type="button" id="matchBtn">Match me</button>
+            <button class="btn btn-ghost btn-sm" type="button" id="clearBtn">Clear filters</button>
+            <label class="sr" for="sort">Sort</label>
+            <select id="sort" style="width:auto;min-height:38px">
+              <option value="deadline">Closing soonest</option>
+              <option value="name">Name A–Z</option>
+              <option value="status">Open first</option>
+              <option value="match">Best match</option>
+            </select>
+          </div>
+        </div>
+        <div class="grid g2" id="list"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="compare-bar" id="cmpBar"><div class="wrap"><div class="grow" id="cmpText"></div>
+    <button class="btn btn-ghost btn-sm" type="button" id="cmpClear">Clear</button>
+    <button class="btn btn-gold btn-sm" type="button" id="cmpGo">Compare</button></div></div>
+
+  <div id="app-footer"></div>
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/scholarship-card.js"></script>
+  <script src="js/scholarships.js"></script>
+</body>
+</html>
